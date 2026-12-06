@@ -2,6 +2,16 @@
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 4.0.0 - 2026-12-06
+
+### Changed
+
+- The CommonJS version is no longer using the Universal Module Definition (UMD), dropping support for AMD loading and the `window.crumble` browser global.
+
+### Removed
+
+- Removed support for ES5 environments; the library now targets `ES2015`.
+
 ## 3.0.1 - 2024-05-26
 
 The package repository has moved and it's now reflected in the package metadata; this version contains no functionality changes.
